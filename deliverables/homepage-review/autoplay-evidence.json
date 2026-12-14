@@ -1,0 +1,744 @@
+{
+  "frames": [
+    {
+      "target": 0,
+      "ms": 117,
+      "loops": 0,
+      "state": [
+        "0.0000",
+        null,
+        "0.0000",
+        null,
+        "0.0000",
+        null,
+        null,
+        "rotate(0.000)",
+        "0.0000",
+        null
+      ],
+      "viewBox": "0 0 760 572",
+      "svgHash": "fc53b12622dca022c400779ec738bff527a7e8e07b6ab6b918755057a2f82170",
+      "homepageBytes": 147444
+    },
+    {
+      "target": 1,
+      "ms": 1017,
+      "loops": 0,
+      "state": [
+        "0.3962",
+        "translate(355.901 218.771)",
+        "0.0000",
+        null,
+        "0.0000",
+        null,
+        null,
+        "rotate(9.801)",
+        "0.0000",
+        null
+      ],
+      "viewBox": "0 0 760 572",
+      "svgHash": "907fe3b981644d4414d4e5c115c3426208b40011f9c7d242880b0498bfdbbe7c",
+      "homepageBytes": 145820
+    },
+    {
+      "target": 2,
+      "ms": 2017,
+      "loops": 0,
+      "state": [
+        "0.0000",
+        null,
+        "0.0000",
+        null,
+        "1.0000",
+        "translate(314.012 416.000)",
+        null,
+        "rotate(0.000)",
+        "0.0000",
+        null
+      ],
+      "viewBox": "0 0 760 572",
+      "svgHash": "d1fb62bc9eb7413c8cf25949af34f5fe59f029d8dd4105e5a0b99de6ee8a4a9d",
+      "homepageBytes": 145904
+    },
+    {
+      "target": 3,
+      "ms": 3017,
+      "loops": 0,
+      "state": [
+        "0.0000",
+        null,
+        "1.0000",
+        "translate(254.842 133.987)",
+        "0.0000",
+        null,
+        null,
+        "rotate(0.000)",
+        "0.0000",
+        null
+      ],
+      "viewBox": "0 0 760 572",
+      "svgHash": "a8200d3d2814986f9279649d87fa2e3a137b623812a9033d59f475e2cd73b584",
+      "homepageBytes": 146203
+    },
+    {
+      "target": 5,
+      "ms": 5016,
+      "loops": 0,
+      "state": [
+        "0.0000",
+        null,
+        "0.0000",
+        null,
+        "0.0000",
+        null,
+        null,
+        "rotate(0.000)",
+        "0.5456",
+        null
+      ],
+      "viewBox": "0 0 760 572",
+      "svgHash": "6ca24ec2fe9e07dba9446d5dd9d3311e8e066ff0063ec39566ce271a30944987",
+      "homepageBytes": 147803
+    },
+    {
+      "target": 7,
+      "ms": 7016,
+      "loops": 0,
+      "state": [
+        "0.0000",
+        null,
+        "0.0000",
+        null,
+        "1.0000",
+        "translate(684.725 416.553)",
+        null,
+        "rotate(0.000)",
+        "0.0000",
+        null
+      ],
+      "viewBox": "0 0 760 572",
+      "svgHash": "1388a1326fcc9c570eabbc80efd6b9ece757c30067040da3bef667edb0b06709",
+      "homepageBytes": 145962
+    },
+    {
+      "target": 9,
+      "ms": 9016,
+      "loops": 0,
+      "state": [
+        "0.0000",
+        null,
+        "0.0000",
+        null,
+        "0.0000",
+        null,
+        null,
+        "rotate(0.000)",
+        "0.0000",
+        null
+      ],
+      "viewBox": "0 0 760 572",
+      "svgHash": "ee88757409397c4d1fa670c61c9973cf329c07b7150aa4731d9d128adc1a5484",
+      "homepageBytes": 148905
+    },
+    {
+      "target": 10,
+      "ms": 16,
+      "loops": 1,
+      "state": [
+        "0.0000",
+        null,
+        "0.0000",
+        null,
+        "0.0000",
+        null,
+        null,
+        "rotate(0.000)",
+        "0.0000",
+        null
+      ],
+      "viewBox": "0 0 760 572",
+      "svgHash": "ee88757409397c4d1fa670c61c9973cf329c07b7150aa4731d9d128adc1a5484",
+      "homepageBytes": 147010
+    },
+    {
+      "target": 12,
+      "ms": 2016,
+      "loops": 1,
+      "state": [
+        "0.0000",
+        null,
+        "0.0000",
+        null,
+        "1.0000",
+        "translate(313.754 416.000)",
+        null,
+        "rotate(0.000)",
+        "0.0000",
+        null
+      ],
+      "viewBox": "0 0 760 572",
+      "svgHash": "063031ff0efd2d6d14f970080aa477285b6cba0aecc4453b8704a294ce873ab1",
+      "homepageBytes": 146019
+    },
+    {
+      "target": 20,
+      "ms": 16,
+      "loops": 2,
+      "state": [
+        "0.0000",
+        null,
+        "0.0000",
+        null,
+        "0.0000",
+        null,
+        null,
+        "rotate(0.000)",
+        "0.0000",
+        null
+      ],
+      "viewBox": "0 0 760 572",
+      "svgHash": "ee88757409397c4d1fa670c61c9973cf329c07b7150aa4731d9d128adc1a5484",
+      "homepageBytes": 147010
+    },
+    {
+      "target": 21.3,
+      "ms": 1316,
+      "loops": 2,
+      "state": [
+        "1.0000",
+        "translate(246.893 240.000)",
+        "0.0000",
+        null,
+        "0.0000",
+        null,
+        null,
+        "rotate(0.000)",
+        "0.0000",
+        null
+      ],
+      "viewBox": "0 0 760 572",
+      "svgHash": "81958ca2026132606ec563834af320a53f96054cfe075bdeefe33bf71fb86a1a",
+      "homepageBytes": 145761
+    }
+  ],
+  "exactStart": {
+    "ms": 0,
+    "loops": 0,
+    "state": [
+      "0.0000",
+      null,
+      "0.0000",
+      null,
+      "0.0000",
+      null,
+      null,
+      "rotate(0.000)",
+      "0.0000",
+      null
+    ],
+    "viewBox": "0 0 760 572"
+  },
+  "viewports": [
+    {
+      "width": 1920,
+      "height": 1080,
+      "initial": {
+        "ms": 257,
+        "loops": 0,
+        "state": [
+          "0.0000",
+          null,
+          "1.0000",
+          "translate(203.627 134.000)",
+          "0.0000",
+          null,
+          null,
+          "rotate(0.000)",
+          "0.0000",
+          null
+        ],
+        "viewBox": "0 0 760 572"
+      },
+      "later": {
+        "ms": 657,
+        "loops": 0,
+        "state": [
+          "0.0000",
+          null,
+          "0.0000",
+          null,
+          "0.0000",
+          null,
+          null,
+          "rotate(7.431)",
+          "0.0000",
+          null
+        ],
+        "viewBox": "0 0 760 572"
+      },
+      "measured": {
+        "fontLoaded": true,
+        "headerHeight": 121,
+        "viewWidth": 1920,
+        "scrollWidth": 1920,
+        "artInBounds": true,
+        "artNotClipped": true,
+        "h1Bottom": 654.640625,
+        "artTop": 262.90625,
+        "actionBottom": 791.140625,
+        "contact": [
+          "rgb(0, 255, 132)",
+          "53px",
+          "13px",
+          "\"Plus Jakarta Sans\", \"Segoe UI\", sans-serif"
+        ],
+        "services": [
+          "rgb(0, 118, 192)",
+          "53px",
+          "13px",
+          "\"Plus Jakarta Sans\", \"Segoe UI\", sans-serif"
+        ]
+      },
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "initial": {
+        "ms": 233,
+        "loops": 0,
+        "state": [
+          "0.0000",
+          null,
+          "1.0000",
+          "translate(206.220 134.000)",
+          "0.0000",
+          null,
+          null,
+          "rotate(0.000)",
+          "0.0000",
+          null
+        ],
+        "viewBox": "0 0 760 572"
+      },
+      "later": {
+        "ms": 683,
+        "loops": 0,
+        "state": [
+          "0.0000",
+          null,
+          "0.0000",
+          null,
+          "0.0000",
+          null,
+          null,
+          "rotate(8.956)",
+          "0.0000",
+          null
+        ],
+        "viewBox": "0 0 760 572"
+      },
+      "measured": {
+        "fontLoaded": true,
+        "headerHeight": 121,
+        "viewWidth": 1440,
+        "scrollWidth": 1440,
+        "artInBounds": true,
+        "artNotClipped": true,
+        "h1Bottom": 553.6875,
+        "artTop": 200.734375,
+        "actionBottom": 690.1875,
+        "contact": [
+          "rgb(0, 255, 132)",
+          "53px",
+          "13px",
+          "\"Plus Jakarta Sans\", \"Segoe UI\", sans-serif"
+        ],
+        "services": [
+          "rgb(0, 118, 192)",
+          "53px",
+          "13px",
+          "\"Plus Jakarta Sans\", \"Segoe UI\", sans-serif"
+        ]
+      },
+      "errors": []
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "initial": {
+        "ms": 167,
+        "loops": 0,
+        "state": [
+          "0.0000",
+          null,
+          "0.6664",
+          "translate(188.210 134.000)",
+          "0.0000",
+          null,
+          null,
+          "rotate(0.000)",
+          "0.0000",
+          null
+        ],
+        "viewBox": "0 0 760 572"
+      },
+      "later": {
+        "ms": 617,
+        "loops": 0,
+        "state": [
+          "0.0000",
+          null,
+          "0.0000",
+          null,
+          "0.0000",
+          null,
+          null,
+          "rotate(5.100)",
+          "0.0000",
+          null
+        ],
+        "viewBox": "0 0 760 572"
+      },
+      "measured": {
+        "fontLoaded": true,
+        "headerHeight": 121,
+        "viewWidth": 1280,
+        "scrollWidth": 1280,
+        "artInBounds": true,
+        "artNotClipped": true,
+        "h1Bottom": 491.3125,
+        "artTop": 181.421875,
+        "actionBottom": 627.8125,
+        "contact": [
+          "rgb(0, 255, 132)",
+          "53px",
+          "13px",
+          "\"Plus Jakarta Sans\", \"Segoe UI\", sans-serif"
+        ],
+        "services": [
+          "rgb(0, 118, 192)",
+          "53px",
+          "13px",
+          "\"Plus Jakarta Sans\", \"Segoe UI\", sans-serif"
+        ]
+      },
+      "errors": []
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "initial": {
+        "ms": 167,
+        "loops": 0,
+        "state": [
+          "0.0000",
+          null,
+          "0.2960",
+          "translate(179.200 134.000)",
+          "0.0000",
+          null,
+          null,
+          "rotate(0.000)",
+          "0.0000",
+          null
+        ],
+        "viewBox": "0 0 760 572"
+      },
+      "later": {
+        "ms": 517,
+        "loops": 0,
+        "state": [
+          "0.0000",
+          null,
+          "0.7634",
+          "translate(270.953 115.136)",
+          "0.0000",
+          null,
+          null,
+          "rotate(0.280)",
+          "0.0000",
+          null
+        ],
+        "viewBox": "0 0 760 572"
+      },
+      "measured": {
+        "fontLoaded": true,
+        "headerHeight": 121,
+        "viewWidth": 1024,
+        "scrollWidth": 1024,
+        "artInBounds": true,
+        "artNotClipped": true,
+        "h1Bottom": 453.96875,
+        "artTop": 179.625,
+        "actionBottom": 590.46875,
+        "contact": [
+          "rgb(0, 255, 132)",
+          "53px",
+          "13px",
+          "\"Plus Jakarta Sans\", \"Segoe UI\", sans-serif"
+        ],
+        "services": [
+          "rgb(0, 118, 192)",
+          "53px",
+          "13px",
+          "\"Plus Jakarta Sans\", \"Segoe UI\", sans-serif"
+        ]
+      },
+      "errors": []
+    },
+    {
+      "width": 768,
+      "height": 1024,
+      "initial": {
+        "ms": 183,
+        "loops": 0,
+        "state": [
+          "0.0000",
+          null,
+          "0.8501",
+          "translate(192.679 134.000)",
+          "0.0000",
+          null,
+          null,
+          "rotate(0.000)",
+          "0.0000",
+          null
+        ],
+        "viewBox": "0 0 760 572"
+      },
+      "later": {
+        "ms": 583,
+        "loops": 0,
+        "state": [
+          "0.0000",
+          null,
+          "0.1294",
+          "translate(284.328 107.079)",
+          "0.0000",
+          null,
+          null,
+          "rotate(4.126)",
+          "0.0000",
+          null
+        ],
+        "viewBox": "0 0 760 572"
+      },
+      "measured": {
+        "fontLoaded": true,
+        "headerHeight": 121,
+        "viewWidth": 768,
+        "scrollWidth": 768,
+        "artInBounds": true,
+        "artNotClipped": true,
+        "h1Bottom": 282.59375,
+        "artTop": 447.09375,
+        "actionBottom": 419.09375,
+        "contact": [
+          "rgb(0, 255, 132)",
+          "53px",
+          "13px",
+          "\"Plus Jakarta Sans\", \"Segoe UI\", sans-serif"
+        ],
+        "services": [
+          "rgb(0, 118, 192)",
+          "53px",
+          "13px",
+          "\"Plus Jakarta Sans\", \"Segoe UI\", sans-serif"
+        ]
+      },
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "initial": {
+        "ms": 183,
+        "loops": 0,
+        "state": [
+          "0.0000",
+          null,
+          "0.4816",
+          "translate(122.866 56.000) scale(.83)",
+          "0.0000",
+          null,
+          null,
+          "rotate(0.000)",
+          "0.0000",
+          null
+        ],
+        "viewBox": "0 0 352 506"
+      },
+      "later": {
+        "ms": 583,
+        "loops": 0,
+        "state": [
+          "0.0000",
+          null,
+          "0.4444",
+          "translate(181.000 86.455) scale(.83)",
+          "0.0000",
+          null,
+          null,
+          "rotate(2.215)",
+          "0.0000",
+          null
+        ],
+        "viewBox": "0 0 352 506"
+      },
+      "measured": {
+        "fontLoaded": true,
+        "headerHeight": 121,
+        "viewWidth": 390,
+        "scrollWidth": 390,
+        "artInBounds": true,
+        "artNotClipped": true,
+        "h1Bottom": 271.359375,
+        "artTop": 453.359375,
+        "actionBottom": 425.359375,
+        "contact": [
+          "rgb(0, 255, 132)",
+          "53px",
+          "13px",
+          "\"Plus Jakarta Sans\", \"Segoe UI\", sans-serif"
+        ],
+        "services": [
+          "rgb(0, 118, 192)",
+          "53px",
+          "13px",
+          "\"Plus Jakarta Sans\", \"Segoe UI\", sans-serif"
+        ]
+      },
+      "errors": []
+    },
+    {
+      "width": 375,
+      "height": 812,
+      "initial": {
+        "ms": 117,
+        "loops": 0,
+        "state": [
+          "0.0000",
+          null,
+          "0.1112",
+          "translate(116.047 56.000) scale(.83)",
+          "0.0000",
+          null,
+          null,
+          "rotate(0.000)",
+          "0.0000",
+          null
+        ],
+        "viewBox": "0 0 352 506"
+      },
+      "later": {
+        "ms": 517,
+        "loops": 0,
+        "state": [
+          "0.0000",
+          null,
+          "0.9209",
+          "translate(181.000 76.220) scale(.83)",
+          "0.0000",
+          null,
+          null,
+          "rotate(0.000)",
+          "0.0000",
+          null
+        ],
+        "viewBox": "0 0 352 506"
+      },
+      "measured": {
+        "fontLoaded": true,
+        "headerHeight": 121,
+        "viewWidth": 375,
+        "scrollWidth": 375,
+        "artInBounds": true,
+        "artNotClipped": true,
+        "h1Bottom": 266.25,
+        "artTop": 448.25,
+        "actionBottom": 420.25,
+        "contact": [
+          "rgb(0, 255, 132)",
+          "53px",
+          "13px",
+          "\"Plus Jakarta Sans\", \"Segoe UI\", sans-serif"
+        ],
+        "services": [
+          "rgb(0, 118, 192)",
+          "53px",
+          "13px",
+          "\"Plus Jakarta Sans\", \"Segoe UI\", sans-serif"
+        ]
+      },
+      "errors": []
+    },
+    {
+      "width": 320,
+      "height": 568,
+      "initial": {
+        "ms": 100,
+        "loops": 0,
+        "state": [
+          "0.0000",
+          null,
+          "0.0000",
+          null,
+          "0.0000",
+          null,
+          null,
+          "rotate(0.000)",
+          "0.0000",
+          null
+        ],
+        "viewBox": "0 0 352 506"
+      },
+      "later": {
+        "ms": 500,
+        "loops": 0,
+        "state": [
+          "0.0000",
+          null,
+          "1.0000",
+          "translate(181.000 72.838) scale(.83)",
+          "0.0000",
+          null,
+          null,
+          "rotate(0.000)",
+          "0.0000",
+          null
+        ],
+        "viewBox": "0 0 352 506"
+      },
+      "measured": {
+        "fontLoaded": true,
+        "headerHeight": 121,
+        "viewWidth": 320,
+        "scrollWidth": 320,
+        "artInBounds": true,
+        "artNotClipped": true,
+        "h1Bottom": 306,
+        "artTop": 488,
+        "actionBottom": 460,
+        "contact": [
+          "rgb(0, 255, 132)",
+          "53px",
+          "13px",
+          "\"Plus Jakarta Sans\", \"Segoe UI\", sans-serif"
+        ],
+        "services": [
+          "rgb(0, 118, 192)",
+          "53px",
+          "13px",
+          "\"Plus Jakarta Sans\", \"Segoe UI\", sans-serif"
+        ]
+      },
+      "errors": []
+    }
+  ],
+  "hoverContinues": true,
+  "reducedMotion": true,
+  "manualPlayback": true,
+  "urlOverride": true,
+  "errors": []
+}

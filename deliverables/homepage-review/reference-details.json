@@ -1,0 +1,972 @@
+{
+  "scope": {
+    "goal": [
+      {
+        "text": "Quality Print and Mail, Text, and Email Solutions",
+        "class": "bde-heading-2-190 bde-heading",
+        "tag": "H1",
+        "rect": {
+          "x": 170,
+          "y": 300,
+          "width": 1100,
+          "height": 213.59375,
+          "top": 300,
+          "right": 1270,
+          "bottom": 513.59375,
+          "left": 170
+        },
+        "size": "89px",
+        "weight": "700",
+        "line": "106.8px",
+        "letter": "normal",
+        "color": "rgb(35, 31, 32)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "padding": "0px",
+        "margin": "0px",
+        "position": "static",
+        "display": "block",
+        "justify": "normal",
+        "maxWidth": "100%",
+        "gap": "normal"
+      },
+      {
+        "text": "Quality Print and Mail, Text, and Email Solutions ... by a 100% employee owned business Co",
+        "class": "section-container",
+        "tag": "DIV",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 904.09375,
+          "top": 0,
+          "right": 1440,
+          "bottom": 904.09375,
+          "left": 0
+        },
+        "size": "16px",
+        "weight": "400",
+        "line": "22.4px",
+        "letter": "normal",
+        "color": "rgb(55, 65, 81)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "padding": "300px 21px 0px",
+        "margin": "0px",
+        "position": "relative",
+        "display": "flex",
+        "justify": "flex-end",
+        "maxWidth": "100%",
+        "gap": "normal"
+      },
+      {
+        "text": "Quality Print and Mail, Text, and Email Solutions ... by a 100% employee owned business Co",
+        "class": "bde-section-2-189 bde-section",
+        "tag": "SECTION",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 904.09375,
+          "top": 0,
+          "right": 1440,
+          "bottom": 904.09375,
+          "left": 0
+        },
+        "size": "16px",
+        "weight": "400",
+        "line": "22.4px",
+        "letter": "normal",
+        "color": "rgb(55, 65, 81)",
+        "bg": "rgb(255, 255, 255)",
+        "padding": "0px",
+        "margin": "0px",
+        "position": "relative",
+        "display": "block",
+        "justify": "normal",
+        "maxWidth": "none",
+        "gap": "normal"
+      },
+      {
+        "text": "<iframe height=\"0\" width=\"0\" style=\"display:none;visibility:hidden\" data-lazy-src=\"https:/",
+        "class": "home wp-singular page-template-default page page-id-2 wp-theme-breakdance-zero breakdance",
+        "tag": "BODY",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 6979.09375,
+          "top": 0,
+          "right": 1440,
+          "bottom": 6979.09375,
+          "left": 0
+        },
+        "size": "16px",
+        "weight": "400",
+        "line": "22.4px",
+        "letter": "normal",
+        "color": "rgb(55, 65, 81)",
+        "bg": "rgb(249, 250, 251)",
+        "padding": "0px",
+        "margin": "0px",
+        "position": "static",
+        "display": "block",
+        "justify": "normal",
+        "maxWidth": "none",
+        "gap": "normal"
+      }
+    ],
+    "paragraph": [
+      {
+        "text": "... by a 100% employee owned business",
+        "class": "bde-text-2-695 bde-text",
+        "tag": "DIV",
+        "rect": {
+          "x": 541.84375,
+          "y": 534.59375,
+          "width": 356.3125,
+          "height": 28.5,
+          "top": 534.59375,
+          "right": 898.15625,
+          "bottom": 563.09375,
+          "left": 541.84375
+        },
+        "size": "19px",
+        "weight": "400",
+        "line": "28.5px",
+        "letter": "normal",
+        "color": "rgb(101, 98, 99)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "padding": "0px",
+        "margin": "21px 0px 0px",
+        "position": "static",
+        "display": "block",
+        "justify": "normal",
+        "maxWidth": "100%",
+        "gap": "normal"
+      },
+      {
+        "text": "Quality Print and Mail, Text, and Email Solutions ... by a 100% employee owned business Co",
+        "class": "section-container",
+        "tag": "DIV",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 904.09375,
+          "top": 0,
+          "right": 1440,
+          "bottom": 904.09375,
+          "left": 0
+        },
+        "size": "16px",
+        "weight": "400",
+        "line": "22.4px",
+        "letter": "normal",
+        "color": "rgb(55, 65, 81)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "padding": "300px 21px 0px",
+        "margin": "0px",
+        "position": "relative",
+        "display": "flex",
+        "justify": "flex-end",
+        "maxWidth": "100%",
+        "gap": "normal"
+      },
+      {
+        "text": "Quality Print and Mail, Text, and Email Solutions ... by a 100% employee owned business Co",
+        "class": "bde-section-2-189 bde-section",
+        "tag": "SECTION",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 904.09375,
+          "top": 0,
+          "right": 1440,
+          "bottom": 904.09375,
+          "left": 0
+        },
+        "size": "16px",
+        "weight": "400",
+        "line": "22.4px",
+        "letter": "normal",
+        "color": "rgb(55, 65, 81)",
+        "bg": "rgb(255, 255, 255)",
+        "padding": "0px",
+        "margin": "0px",
+        "position": "relative",
+        "display": "block",
+        "justify": "normal",
+        "maxWidth": "none",
+        "gap": "normal"
+      }
+    ],
+    "header": [
+      {
+        "text": "Close What We Do Print & Mail Print Document Certified Mail MICR Check Printing Digital Em",
+        "class": "bde-section-69-174 bde-section",
+        "tag": "SECTION",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 121,
+          "top": 0,
+          "right": 1440,
+          "bottom": 121,
+          "left": 0
+        },
+        "size": "16px",
+        "weight": "400",
+        "line": "22.4px",
+        "letter": "normal",
+        "color": "rgb(55, 65, 81)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "padding": "0px",
+        "margin": "0px 0px -121px",
+        "position": "relative",
+        "display": "block",
+        "justify": "normal",
+        "maxWidth": "none",
+        "gap": "normal"
+      },
+      {
+        "text": "<iframe height=\"0\" width=\"0\" style=\"display:none;visibility:hidden\" data-lazy-src=\"https:/",
+        "class": "home wp-singular page-template-default page page-id-2 wp-theme-breakdance-zero breakdance",
+        "tag": "BODY",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 1440,
+          "height": 6979.09375,
+          "top": 0,
+          "right": 1440,
+          "bottom": 6979.09375,
+          "left": 0
+        },
+        "size": "16px",
+        "weight": "400",
+        "line": "22.4px",
+        "letter": "normal",
+        "color": "rgb(55, 65, 81)",
+        "bg": "rgb(249, 250, 251)",
+        "padding": "0px",
+        "margin": "0px",
+        "position": "static",
+        "display": "block",
+        "justify": "normal",
+        "maxWidth": "none",
+        "gap": "normal"
+      }
+    ],
+    "logos": [
+      {
+        "text": "",
+        "class": "breakdance-image-object",
+        "tag": "IMG",
+        "rect": {
+          "x": 41,
+          "y": 30.484375,
+          "width": 230.84375,
+          "height": 60.03125,
+          "top": 30.484375,
+          "right": 271.84375,
+          "bottom": 90.515625,
+          "left": 41
+        },
+        "size": "16px",
+        "weight": "400",
+        "line": "22.4px",
+        "letter": "normal",
+        "color": "rgb(59, 130, 246)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "padding": "0px",
+        "margin": "0px",
+        "position": "static",
+        "display": "block",
+        "justify": "normal",
+        "maxWidth": "100%",
+        "gap": "normal",
+        "src": "https://img.aelieve.com/w:1536/h:399/q:mauto/f:best/https://renkim.com/wp-content/uploads/RGB-Renkim-Logo-2026.png"
+      },
+      {
+        "text": "",
+        "class": "",
+        "tag": "IMG",
+        "rect": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0,
+          "top": 0,
+          "right": 0,
+          "bottom": 0,
+          "left": 0
+        },
+        "size": "16px",
+        "weight": "400",
+        "line": "22.4px",
+        "letter": "normal",
+        "color": "rgb(55, 65, 81)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "padding": "0px",
+        "margin": "0px",
+        "position": "static",
+        "display": "block",
+        "justify": "normal",
+        "maxWidth": "100%",
+        "gap": "normal",
+        "src": ""
+      }
+    ],
+    "nav": [
+      {
+        "text": "What We Do",
+        "class": "breakdance-menu-link",
+        "tag": "BUTTON",
+        "rect": {
+          "x": 407.6875,
+          "y": 32,
+          "width": 119.46875,
+          "height": 57,
+          "top": 32,
+          "right": 527.15625,
+          "bottom": 89,
+          "left": 407.6875
+        },
+        "size": "17px",
+        "weight": "500",
+        "line": "17px",
+        "letter": "normal",
+        "color": "rgb(35, 31, 32)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "padding": "20px 0px 20px 20px",
+        "margin": "0px",
+        "position": "relative",
+        "display": "flex",
+        "justify": "space-between",
+        "maxWidth": "none",
+        "gap": "normal"
+      },
+      {
+        "text": "What We Do",
+        "class": "breakdance-dropdown-toggle",
+        "tag": "DIV",
+        "rect": {
+          "x": 407.6875,
+          "y": 32,
+          "width": 157.46875,
+          "height": 57,
+          "top": 32,
+          "right": 565.15625,
+          "bottom": 89,
+          "left": 407.6875
+        },
+        "size": "16px",
+        "weight": "400",
+        "line": "22.4px",
+        "letter": "normal",
+        "color": "rgb(55, 65, 81)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "padding": "0px",
+        "margin": "0px",
+        "position": "relative",
+        "display": "flex",
+        "justify": "normal",
+        "maxWidth": "none",
+        "gap": "normal"
+      },
+      {
+        "text": "What We Do Print & Mail Print Document Certified Mail MICR Check Printing Digital Email Te",
+        "class": "breakdance-dropdown breakdance-dropdown--custom",
+        "tag": "DIV",
+        "rect": {
+          "x": 407.6875,
+          "y": 32,
+          "width": 157.46875,
+          "height": 57,
+          "top": 32,
+          "right": 565.15625,
+          "bottom": 89,
+          "left": 407.6875
+        },
+        "size": "16px",
+        "weight": "400",
+        "line": "22.4px",
+        "letter": "normal",
+        "color": "rgb(55, 65, 81)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "padding": "0px",
+        "margin": "0px",
+        "position": "relative",
+        "display": "block",
+        "justify": "normal",
+        "maxWidth": "none",
+        "gap": "normal"
+      },
+      {
+        "text": "What We Do Print & Mail Print Document Certified Mail MICR Check Printing Digital Email Te",
+        "class": "bde-menu-custom-dropdown-69-199 bde-menu-custom-dropdown breakdance-menu-item",
+        "tag": "LI",
+        "rect": {
+          "x": 407.6875,
+          "y": 32,
+          "width": 157.46875,
+          "height": 57,
+          "top": 32,
+          "right": 565.15625,
+          "bottom": 89,
+          "left": 407.6875
+        },
+        "size": "16px",
+        "weight": "400",
+        "line": "22.4px",
+        "letter": "normal",
+        "color": "rgb(55, 65, 81)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "padding": "0px",
+        "margin": "0px",
+        "position": "relative",
+        "display": "list-item",
+        "justify": "normal",
+        "maxWidth": "none",
+        "gap": "normal"
+      },
+      {
+        "text": "Close What We Do Print & Mail Print Document Certified Mail MICR Check Printing Digital Em",
+        "class": "breakdance-menu-list",
+        "tag": "UL",
+        "rect": {
+          "x": 407.6875,
+          "y": 32,
+          "width": 624.625,
+          "height": 57,
+          "top": 32,
+          "right": 1032.3125,
+          "bottom": 89,
+          "left": 407.6875
+        },
+        "size": "16px",
+        "weight": "400",
+        "line": "22.4px",
+        "letter": "normal",
+        "color": "rgb(55, 65, 81)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "padding": "0px",
+        "margin": "0px",
+        "position": "static",
+        "display": "flex",
+        "justify": "flex-start",
+        "maxWidth": "none",
+        "gap": "0px"
+      },
+      {
+        "text": "Close What We Do Print & Mail Print Document Certified Mail MICR Check Printing Digital Em",
+        "class": "breakdance-menu breakdance-menu--collapse breakdance-menu--placement-left breakdance-menu--dropdown-dropdown breakdance-menu--anim-fade breakdance-menu--fullscreen breakdance-menu--enabled",
+        "tag": "NAV",
+        "rect": {
+          "x": 407.6875,
+          "y": 32,
+          "width": 624.625,
+          "height": 57,
+          "top": 32,
+          "right": 1032.3125,
+          "bottom": 89,
+          "left": 407.6875
+        },
+        "size": "16px",
+        "weight": "400",
+        "line": "22.4px",
+        "letter": "normal",
+        "color": "rgb(55, 65, 81)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "padding": "0px",
+        "margin": "0px",
+        "position": "relative",
+        "display": "flex",
+        "justify": "normal",
+        "maxWidth": "none",
+        "gap": "normal"
+      },
+      {
+        "text": "Close What We Do Print & Mail Print Document Certified Mail MICR Check Printing Digital Em",
+        "class": "bde-menu-69-187 bde-menu",
+        "tag": "DIV",
+        "rect": {
+          "x": 407.6875,
+          "y": 32,
+          "width": 624.625,
+          "height": 57,
+          "top": 32,
+          "right": 1032.3125,
+          "bottom": 89,
+          "left": 407.6875
+        },
+        "size": "16px",
+        "weight": "400",
+        "line": "22.4px",
+        "letter": "normal",
+        "color": "rgb(55, 65, 81)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "padding": "0px",
+        "margin": "0px",
+        "position": "static",
+        "display": "block",
+        "justify": "normal",
+        "maxWidth": "none",
+        "gap": "normal"
+      }
+    ],
+    "schedule": [
+      {
+        "text": "Schedule A Call",
+        "href": "https://renkim.com/contact-us/",
+        "class": "breakdance-link button-atom button-atom--custom bde-button__button",
+        "tag": "A",
+        "rect": {
+          "x": 1396.5,
+          "y": 375,
+          "width": 19,
+          "height": 164.953125,
+          "top": 375,
+          "right": 1415.5,
+          "bottom": 539.953125,
+          "left": 1396.5
+        },
+        "size": "17px",
+        "weight": "500",
+        "line": "17px",
+        "letter": "0.3px",
+        "color": "rgb(255, 255, 255)",
+        "bg": "rgba(100, 46, 218, 0)",
+        "padding": "0px",
+        "margin": "0px",
+        "position": "static",
+        "display": "inline-flex",
+        "justify": "center",
+        "maxWidth": "100%",
+        "gap": "normal"
+      },
+      {
+        "text": "Schedule A Call",
+        "class": "bde-button-69-186 bde-button",
+        "tag": "DIV",
+        "rect": {
+          "x": 1375.5,
+          "y": 354,
+          "width": 64.5,
+          "height": 210,
+          "top": 354,
+          "right": 1440,
+          "bottom": 564,
+          "left": 1375.5
+        },
+        "size": "16px",
+        "weight": "400",
+        "line": "22.4px",
+        "letter": "normal",
+        "color": "rgb(55, 65, 81)",
+        "bg": "rgb(0, 10, 202)",
+        "padding": "21px",
+        "margin": "0px",
+        "position": "fixed",
+        "display": "block",
+        "justify": "normal",
+        "maxWidth": "100%",
+        "gap": "normal"
+      },
+      {
+        "text": "Contact Schedule A Call",
+        "class": "bde-div-69-183 bde-div",
+        "tag": "DIV",
+        "rect": {
+          "x": 1127.40625,
+          "y": 34,
+          "width": 271.59375,
+          "height": 53,
+          "top": 34,
+          "right": 1399,
+          "bottom": 87,
+          "left": 1127.40625
+        },
+        "size": "16px",
+        "weight": "400",
+        "line": "22.4px",
+        "letter": "normal",
+        "color": "rgb(55, 65, 81)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "padding": "0px",
+        "margin": "0px",
+        "position": "relative",
+        "display": "flex",
+        "justify": "flex-end",
+        "maxWidth": "100%",
+        "gap": "13px"
+      },
+      {
+        "text": "Close What We Do Print & Mail Print Document Certified Mail MICR Check Printing Digital Em",
+        "class": "section-container",
+        "tag": "DIV",
+        "rect": {
+          "x": 20,
+          "y": 0,
+          "width": 1400,
+          "height": 121,
+          "top": 0,
+          "right": 1420,
+          "bottom": 121,
+          "left": 20
+        },
+        "size": "16px",
+        "weight": "400",
+        "line": "22.4px",
+        "letter": "normal",
+        "color": "rgb(55, 65, 81)",
+        "bg": "rgba(0, 0, 0, 0)",
+        "padding": "21px",
+        "margin": "0px",
+        "position": "relative",
+        "display": "flex",
+        "justify": "space-between",
+        "maxWidth": "1400px",
+        "gap": "normal"
+      }
+    ],
+    "menu": [
+      {
+        "title": "What We Do",
+        "groups": []
+      },
+      {
+        "title": "Who We Are",
+        "groups": [
+          {
+            "title": "About Us",
+            "links": [
+              [
+                "Leadership",
+                "https://renkim.com/about-us/#leadership"
+              ],
+              [
+                "History",
+                "https://renkim.com/about-us/#history"
+              ],
+              [
+                "Core Values",
+                "https://renkim.com/about-us/#values"
+              ],
+              [
+                "The ESOP Advantage",
+                "https://renkim.com/the-esop-advantage/"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Who We Help",
+        "groups": [
+          {
+            "title": "Industries We Serve",
+            "links": [
+              [
+                "Automotive",
+                "https://renkim.com/industries-served/#automotive"
+              ],
+              [
+                "Class Action/Data Breach",
+                "https://renkim.com/industries-served/#class-action"
+              ],
+              [
+                "Financial",
+                "https://renkim.com/industries-served/#financial"
+              ],
+              [
+                "Government/Municipality",
+                "https://renkim.com/industries-served/#gov"
+              ],
+              [
+                "Healthcare",
+                "https://renkim.com/industries-served/#healthcare"
+              ],
+              [
+                "Mortgage",
+                "https://renkim.com/industries-served/#mortgage"
+              ],
+              [
+                "Receivables Management",
+                "https://renkim.com/industries-served/#receivables"
+              ],
+              [
+                "Telecom/Internet",
+                "https://renkim.com/industries-served/#telecom"
+              ],
+              [
+                "Utility",
+                "https://renkim.com/industries-served/#utility"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "title": "Resources",
+        "groups": [
+          {
+            "title": "Quick Links",
+            "links": [
+              [
+                "Compliance",
+                "https://renkim.com/compliance/"
+              ],
+              [
+                "Renkim on the Road",
+                "https://renkim.com/on-the-road/"
+              ],
+              [
+                "Renkim in the Community",
+                "https://renkim.com/in-the-community/"
+              ],
+              [
+                "Careers",
+                "https://renkim.com/careers/"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "font": [
+      "https://renkim.com/wp-content/cache/flying-press/LDIoaomQNQcsA88c7O9yZ4KMCoOg4Ko20yygg_vb.woff2"
+    ]
+  },
+  "widths": {
+    "320": {
+      "mobile": true,
+      "hSize": "48px",
+      "line": "57.6px",
+      "weight": "700",
+      "letter": "normal",
+      "margin": "0px",
+      "logo": {
+        "x": 21,
+        "y": 35.921875,
+        "width": 189,
+        "height": 49.15625,
+        "top": 35.921875,
+        "right": 210,
+        "bottom": 85.078125,
+        "left": 21
+      },
+      "p": "19px"
+    },
+    "390": {
+      "mobile": true,
+      "hSize": "48px",
+      "line": "57.6px",
+      "weight": "700",
+      "letter": "normal",
+      "margin": "0px",
+      "logo": {
+        "x": 21,
+        "y": 35.921875,
+        "width": 189,
+        "height": 49.15625,
+        "top": 35.921875,
+        "right": 210,
+        "bottom": 85.078125,
+        "left": 21
+      },
+      "p": "19px"
+    },
+    "479": {
+      "mobile": true,
+      "hSize": "48px",
+      "line": "57.6px",
+      "weight": "700",
+      "letter": "normal",
+      "margin": "0px",
+      "logo": {
+        "x": 21,
+        "y": 35.921875,
+        "width": 189,
+        "height": 49.15625,
+        "top": 35.921875,
+        "right": 210,
+        "bottom": 85.078125,
+        "left": 21
+      },
+      "p": "19px"
+    },
+    "560": {
+      "mobile": true,
+      "hSize": "48px",
+      "line": "57.6px",
+      "weight": "700",
+      "letter": "normal",
+      "margin": "0px",
+      "logo": {
+        "x": 21,
+        "y": 21,
+        "width": 308.203125,
+        "height": 80.15625,
+        "top": 21,
+        "right": 329.203125,
+        "bottom": 101.15625,
+        "left": 21
+      },
+      "p": "19px"
+    },
+    "768": {
+      "mobile": true,
+      "hSize": "62px",
+      "line": "74.4px",
+      "weight": "700",
+      "letter": "normal",
+      "margin": "0px",
+      "logo": {
+        "x": 21,
+        "y": 28.40625,
+        "width": 246.828125,
+        "height": 64.1875,
+        "top": 28.40625,
+        "right": 267.828125,
+        "bottom": 92.59375,
+        "left": 21
+      },
+      "p": "19px"
+    },
+    "960": {
+      "mobile": true,
+      "hSize": "62px",
+      "line": "74.4px",
+      "weight": "700",
+      "letter": "normal",
+      "margin": "0px",
+      "logo": {
+        "x": 21,
+        "y": 21,
+        "width": 312.109375,
+        "height": 81.171875,
+        "top": 21,
+        "right": 333.109375,
+        "bottom": 102.171875,
+        "left": 21
+      },
+      "p": "19px"
+    },
+    "991": {
+      "mobile": true,
+      "hSize": "62px",
+      "line": "74.4px",
+      "weight": "700",
+      "letter": "normal",
+      "margin": "0px",
+      "logo": {
+        "x": 21,
+        "y": 21,
+        "width": 322.640625,
+        "height": 83.90625,
+        "top": 21,
+        "right": 343.640625,
+        "bottom": 104.90625,
+        "left": 21
+      },
+      "p": "19px"
+    },
+    "1024": {
+      "mobile": false,
+      "hSize": "75px",
+      "line": "90px",
+      "weight": "700",
+      "letter": "normal",
+      "margin": "0px",
+      "logo": {
+        "x": 21,
+        "y": 38.796875,
+        "width": 166.921875,
+        "height": 43.40625,
+        "top": 38.796875,
+        "right": 187.921875,
+        "bottom": 82.203125,
+        "left": 21
+      },
+      "p": "19px"
+    },
+    "1025": {
+      "mobile": false,
+      "hSize": "75px",
+      "line": "90px",
+      "weight": "700",
+      "letter": "normal",
+      "margin": "0px",
+      "logo": {
+        "x": 21,
+        "y": 38.765625,
+        "width": 167.09375,
+        "height": 43.453125,
+        "top": 38.765625,
+        "right": 188.09375,
+        "bottom": 82.21875,
+        "left": 21
+      },
+      "p": "19px"
+    },
+    "1120": {
+      "mobile": false,
+      "hSize": "89px",
+      "line": "106.8px",
+      "weight": "700",
+      "letter": "normal",
+      "margin": "0px",
+      "logo": {
+        "x": 21,
+        "y": 43.671875,
+        "width": 183.25,
+        "height": 47.65625,
+        "top": 43.671875,
+        "right": 204.25,
+        "bottom": 91.328125,
+        "left": 21
+      },
+      "p": "19px"
+    },
+    "1200": {
+      "mobile": false,
+      "hSize": "89px",
+      "line": "106.8px",
+      "weight": "700",
+      "letter": "normal",
+      "margin": "0px",
+      "logo": {
+        "x": 21,
+        "y": 41.90625,
+        "width": 196.84375,
+        "height": 51.1875,
+        "top": 41.90625,
+        "right": 217.84375,
+        "bottom": 93.09375,
+        "left": 21
+      },
+      "p": "19px"
+    },
+    "1280": {
+      "mobile": false,
+      "hSize": "89px",
+      "line": "106.8px",
+      "weight": "700",
+      "letter": "normal",
+      "margin": "0px",
+      "logo": {
+        "x": 21,
+        "y": 33.125,
+        "width": 210.453125,
+        "height": 54.734375,
+        "top": 33.125,
+        "right": 231.453125,
+        "bottom": 87.859375,
+        "left": 21
+      },
+      "p": "19px"
+    }
+  }
+}

@@ -1,0 +1,348 @@
+{
+  "results": [
+    {
+      "surface": "homepage",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              "#email-channel > text[x=\"0\"][y=\"107\"][font-size=\"19\"]"
+            ],
+            [
+              "#messaging-channel > text[x=\"0\"][y=\"107\"][font-size=\"19\"]"
+            ],
+            [
+              "#print-mail-channel > text[x=\"0\"][y=\"107\"][font-size=\"19\"]"
+            ],
+            [
+              "text[y=\"8\"]"
+            ],
+            [
+              "text[y=\"30\"]"
+            ],
+            [
+              "text[y=\"41\"]"
+            ],
+            [
+              "text[y=\"70\"]"
+            ],
+            [
+              "text[y=\"96\"]"
+            ],
+            [
+              "text[y=\"119\"]"
+            ],
+            [
+              "text[x=\"15\"]"
+            ],
+            [
+              "text[y=\"60\"]"
+            ],
+            [
+              "text[y=\"81\"]"
+            ]
+          ]
+        }
+      ],
+      "passes": 24,
+      "errors": []
+    },
+    {
+      "surface": "homepage",
+      "width": 390,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              "#email-channel > text[x=\"0\"][y=\"107\"][font-size=\"19\"]"
+            ],
+            [
+              "#messaging-channel > text[x=\"0\"][y=\"107\"][font-size=\"19\"]"
+            ],
+            [
+              "#print-mail-channel > text[x=\"0\"][y=\"107\"][font-size=\"19\"]"
+            ],
+            [
+              "text[y=\"8\"]"
+            ],
+            [
+              "text[y=\"30\"]"
+            ],
+            [
+              "text[y=\"41\"]"
+            ],
+            [
+              "text[y=\"70\"]"
+            ],
+            [
+              "text[y=\"96\"]"
+            ],
+            [
+              "text[y=\"119\"]"
+            ],
+            [
+              "text[x=\"15\"]"
+            ],
+            [
+              "text[y=\"60\"]"
+            ],
+            [
+              "text[y=\"81\"]"
+            ]
+          ]
+        }
+      ],
+      "passes": 25,
+      "errors": []
+    },
+    {
+      "surface": "studio",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              "#email-channel > text[x=\"0\"][y=\"107\"][font-size=\"19\"]"
+            ],
+            [
+              "#messaging-channel > text[x=\"0\"][y=\"107\"][font-size=\"19\"]"
+            ],
+            [
+              "#print-mail-channel > text[x=\"0\"][y=\"107\"][font-size=\"19\"]"
+            ],
+            [
+              "text[y=\"8\"]"
+            ],
+            [
+              "text[y=\"30\"]"
+            ],
+            [
+              "text[y=\"41\"]"
+            ],
+            [
+              "text[y=\"70\"]"
+            ],
+            [
+              "text[y=\"96\"]"
+            ],
+            [
+              "text[y=\"119\"]"
+            ],
+            [
+              "text[x=\"15\"]"
+            ],
+            [
+              "text[y=\"60\"]"
+            ],
+            [
+              "text[y=\"81\"]"
+            ]
+          ]
+        }
+      ],
+      "passes": 26,
+      "errors": []
+    },
+    {
+      "surface": "studio",
+      "width": 390,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              "#email-channel > text[x=\"0\"][y=\"107\"][font-size=\"19\"]"
+            ],
+            [
+              "#messaging-channel > text[x=\"0\"][y=\"107\"][font-size=\"19\"]"
+            ],
+            [
+              "#print-mail-channel > text[x=\"0\"][y=\"107\"][font-size=\"19\"]"
+            ],
+            [
+              "text[y=\"8\"]"
+            ],
+            [
+              "text[y=\"30\"]"
+            ],
+            [
+              "text[y=\"41\"]"
+            ],
+            [
+              "text[y=\"70\"]"
+            ],
+            [
+              "text[y=\"96\"]"
+            ],
+            [
+              "text[y=\"119\"]"
+            ],
+            [
+              "text[x=\"15\"]"
+            ],
+            [
+              "text[y=\"60\"]"
+            ],
+            [
+              "text[y=\"81\"]"
+            ]
+          ]
+        }
+      ],
+      "passes": 26,
+      "errors": []
+    },
+    {
+      "surface": "standalone",
+      "width": 1440,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              "#email-channel > text[x=\"0\"][y=\"107\"][font-size=\"19\"]"
+            ],
+            [
+              "#messaging-channel > text[x=\"0\"][y=\"107\"][font-size=\"19\"]"
+            ],
+            [
+              "#print-mail-channel > text[x=\"0\"][y=\"107\"][font-size=\"19\"]"
+            ],
+            [
+              "text[y=\"8\"]"
+            ],
+            [
+              "text[y=\"30\"]"
+            ],
+            [
+              "text[y=\"41\"]"
+            ],
+            [
+              "text[y=\"70\"]"
+            ],
+            [
+              "text[y=\"96\"]"
+            ],
+            [
+              "text[y=\"119\"]"
+            ],
+            [
+              "text[x=\"15\"]"
+            ],
+            [
+              "text[y=\"60\"]"
+            ],
+            [
+              "text[y=\"81\"]"
+            ]
+          ]
+        }
+      ],
+      "passes": 21,
+      "errors": []
+    },
+    {
+      "surface": "standalone",
+      "width": 390,
+      "violations": [],
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "targets": [
+            [
+              "#email-channel > text[x=\"0\"][y=\"107\"][font-size=\"19\"]"
+            ],
+            [
+              "#messaging-channel > text[x=\"0\"][y=\"107\"][font-size=\"19\"]"
+            ],
+            [
+              "#print-mail-channel > text[x=\"0\"][y=\"107\"][font-size=\"19\"]"
+            ],
+            [
+              "text[y=\"8\"]"
+            ],
+            [
+              "text[y=\"30\"]"
+            ],
+            [
+              "text[y=\"41\"]"
+            ],
+            [
+              "text[y=\"70\"]"
+            ],
+            [
+              "text[y=\"96\"]"
+            ],
+            [
+              "text[y=\"119\"]"
+            ],
+            [
+              "text[x=\"15\"]"
+            ],
+            [
+              "text[y=\"60\"]"
+            ],
+            [
+              "text[y=\"81\"]"
+            ]
+          ]
+        }
+      ],
+      "passes": 21,
+      "errors": []
+    }
+  ],
+  "masters": [
+    {
+      "name": "renkim-cascade",
+      "width": 2280,
+      "height": 1716,
+      "svgBytes": 9923
+    },
+    {
+      "name": "renkim-cascade-mobile",
+      "width": 1408,
+      "height": 2024,
+      "svgBytes": 9879
+    }
+  ],
+  "svgContrast": [
+    {
+      "label": "Customer input and supporting labels on slate",
+      "ratio": 6.63
+    },
+    {
+      "label": "Channel labels on slate",
+      "ratio": 13.37
+    },
+    {
+      "label": "Engine supporting labels on its lightest enamel",
+      "ratio": 5.53
+    },
+    {
+      "label": "Engine headings on its lightest enamel",
+      "ratio": 8.28
+    },
+    {
+      "label": "Reporting heading on its brightest pulse",
+      "ratio": 9.53
+    },
+    {
+      "label": "Reporting secondary labels on white",
+      "ratio": 7.08
+    },
+    {
+      "label": "Primary action",
+      "ratio": 6.85
+    }
+  ]
+}

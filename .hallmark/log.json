@@ -1,0 +1,36 @@
+[
+ {
+  "date": "2026-12-13",
+  "mode": "redesign",
+  "depth": "polish",
+  "scope": "page",
+  "theme": "custom",
+  "entry": "src/style.css",
+  "kept": "Homepage layout, copy, navigation, controls and export IDs used for routing",
+  "signature": "Open-orbit packet selector with one selected route and delivery receipt",
+  "prompt": "Audit and refine the Renkim Intelligent Omnichannel Waterfall static artwork"
+ },
+ {
+  "date": "2026-12-13",
+  "shape": "cascade plate",
+  "theme": "custom",
+  "axes": "light/grotesk-sans/cool",
+  "hero": "asymmetric split",
+  "nav": "wordmark and service row",
+  "footer": "outcomes rail",
+  "imagery": "original vector routing instrument",
+  "photos": [],
+  "entry": "src/style.css",
+  "fingerprint": "renkim-open-orbit-cascade",
+  "sections": [
+   "homepage hero",
+   "outcomes strip"
+  ],
+  "signature": "segmented open-orbit routing chassis above tiered delivery tracks",
+  "waived": [
+   "80 original SVG illustration commissioned"
+  ],
+  "prompt": "Renkim Intelligent Communication Cascade, static homepage art",
+  "mode": "build"
+ }
+]

@@ -1,0 +1,18 @@
+/* Hallmark · cascade plate shared base · v2.0.0 */
+*, *::before, *::after { box-sizing: border-box; }
+html, body { overflow-x: clip; scrollbar-color: var(--color-line-strong) var(--color-paper); }
+::selection { color: var(--color-ink); background: var(--color-selected); }
+body { margin: 0; font-family: var(--font-body); color: var(--color-ink); background: var(--color-paper); }
+body, button, select { font-synthesis: none; }
+a { color: inherit; }
+button, select { font: inherit; }
+button { cursor: pointer; }
+:where(button, select):disabled { cursor: not-allowed; color: var(--color-secondary); background: var(--color-stage); }
+:where(a, button, summary, select, input):focus-visible { outline: 2px solid var(--color-action); outline-offset: 4px; }
+:where(h1, h2, p, figure) { margin: 0; }
+h1 { font-family: var(--font-display); min-width: 0; overflow-wrap: break-word; text-wrap: balance; }
+svg { display: block; }
+img { display: block; max-width: 100%; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
+}

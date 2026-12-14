@@ -1,0 +1,6 @@
+{
+  "material": ["references/creative-brief.md", "references/RGB Renkim Logo 2026.png", "references/100% Employee Owned.webp", "references/Renkim Omnichannel Inspo 1.mp4", "references/Renkim Omnichannel Inspo 2.mp4", "references/Renkim OmniChannel Inspo 3.mp4"],
+  "preserved": ["Vue 3", "TypeScript", "Vite", "Client artwork and reference files"],
+  "introduced": ["Editorial homepage demo", "Vector routing instrument", "Independent artwork studio"],
+  "source": "docs/reference-analysis.md"
+}

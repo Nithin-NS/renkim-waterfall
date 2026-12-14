@@ -1,0 +1,42 @@
+{
+  "name": "renkim-waterfall",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc -b && vite build",
+    "preview": "vite preview",
+    "export:static": "node scripts/export-static.mjs",
+    "check:visual": "node scripts/check-visual.mjs",
+    "check:motion": "node scripts/check-motion.mjs",
+    "render:motion-preview": "node scripts/render-motion-preview.mjs",
+    "export:lottie": "node scripts/export-lottie.mjs",
+    "check:lottie": "node scripts/validate-lottie.mjs && node scripts/validate-dotlottie.mjs",
+    "export:standalone": "node scripts/export-standalone.mjs",
+    "export:video": "node scripts/render-motion-preview.mjs",
+    "export:gif": "node scripts/export-gif.mjs",
+    "check:media": "node scripts/validate-media.mjs",
+    "check:final": "node scripts/audit-final.mjs",
+    "package:delivery": "node scripts/package-delivery.mjs"
+  },
+  "dependencies": {
+    "animejs": "^5.0.1",
+    "lottie-web": "^5.13.0",
+    "vue": "^3.5.46"
+  },
+  "devDependencies": {
+    "@lottiefiles/dotlottie-web": "0.83.2",
+    "@playwright/test": "^1.66.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/node": "^26.6.6",
+    "@vitejs/plugin-vue": "^6.0.11",
+    "@vue/tsconfig": "^0.9.1",
+    "axe-core": "4.14.1",
+    "sharp": "^0.35.6",
+    "tailwindcss": "^4.3.5",
+    "typescript": "~6.0.3",
+    "vite": "^8.4.0",
+    "vue-tsc": "^3.3.14"
+  }
+}

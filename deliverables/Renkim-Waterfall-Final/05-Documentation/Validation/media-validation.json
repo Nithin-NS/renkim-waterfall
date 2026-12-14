@@ -1,0 +1,40 @@
+[
+  {
+    "name": "renkim-cascade-1080p.mp4",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "frames": 300,
+    "durationMs": 10000,
+    "alpha": false,
+    "seamSsim": 0.999373
+  },
+  {
+    "name": "renkim-cascade-4k.mp4",
+    "width": 3840,
+    "height": 2160,
+    "fps": 30,
+    "frames": 300,
+    "durationMs": 10000,
+    "alpha": false,
+    "seamSsim": 0.999624
+  },
+  {
+    "name": "renkim-cascade-transparent.webm",
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "frames": 300,
+    "durationMs": 10000,
+    "alpha": true
+  },
+  {
+    "name": "renkim-cascade-preview.gif",
+    "width": 720,
+    "height": 405,
+    "frames": 150,
+    "nominalFps": 15,
+    "durationMs": 9990,
+    "loop": "continuous"
+  }
+]
